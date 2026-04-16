@@ -1,0 +1,1903 @@
+{
+  "pages": {
+    "page_0": {
+      "id": "page_0",
+      "mode": "FIT_WINDOW",
+      "type": "NORMAL",
+      "layout": {
+        "LARGE": "layout_0"
+      },
+      "isDefault": true,
+      "isVisible": true,
+      "label": "Actividades",
+      "header": true,
+      "bodyBackgroundColor": "var(--sys-color-secondary-text)",
+      "bodyTextColor": "#1a1c1c"
+    }
+  },
+  "layouts": {
+    "layout_0": {
+      "type": "FIXED",
+      "content": {
+        "1": {
+          "type": "WIDGET",
+          "widgetId": "widget_7",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "0.0%",
+            "width": "100.0%",
+            "height": "100.0%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": false,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH",
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "order": [
+        "1"
+      ]
+    },
+    "layout_1": {
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_2",
+          "bbox": {
+            "left": "0.9%",
+            "right": "60.5%",
+            "top": "6.4%",
+            "bottom": "6.5%",
+            "width": "38.6%",
+            "height": "87.1%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": true,
+              "left": false,
+              "top": false,
+              "bottom": true
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "2": {
+          "type": "WIDGET",
+          "widgetId": "widget_4",
+          "bbox": {
+            "right": "0.8%",
+            "width": "100.0%",
+            "height": "3.8%",
+            "top": "0px"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "AUTO",
+              "height": "AUTO",
+              "right": false,
+              "left": true,
+              "top": false,
+              "bottom": true
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "type": "FIXED",
+      "setting": {
+        "lockDescendants": true
+      },
+      "order": [
+        "0",
+        "2"
+      ]
+    },
+    "layout_2": {
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_12",
+          "bbox": {
+            "left": "87.5%",
+            "right": "0.4%",
+            "top": "82.4%",
+            "bottom": "2.5%",
+            "width": "12.1%",
+            "height": "15.1%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": true,
+              "bottom": false
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "type": "FIXED",
+      "label": "Map FixedLayout",
+      "order": [
+        "0"
+      ]
+    },
+    "layout_3": {
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_3",
+          "bbox": {},
+          "setting": {}
+        },
+        "1": {
+          "type": "WIDGET",
+          "widgetId": "widget_6",
+          "bbox": {},
+          "setting": {}
+        }
+      },
+      "type": "FIXED",
+      "label": "Controller layout",
+      "order": [
+        "0",
+        "1"
+      ]
+    },
+    "layout_4": {
+      "content": {
+        "0": {
+          "type": "SECTION",
+          "sectionId": "section_1",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "4.1%",
+            "bottom": "-0.0%",
+            "width": "100.0%",
+            "height": "95.9%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH"
+            },
+            "vCenter": false
+          }
+        },
+        "1": {
+          "type": "WIDGET",
+          "widgetId": "widget_8",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "95.9%",
+            "width": "100.0%",
+            "height": "4.1%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "STRETCH",
+              "height": "STRETCH",
+              "left": false,
+              "right": false,
+              "top": false,
+              "bottom": false
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "type": "FIXED",
+      "label": "Primero",
+      "order": [
+        "0",
+        "1"
+      ]
+    },
+    "layout_5": {
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_1",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "0.0%",
+            "width": "100.0%",
+            "height": "100.0%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": true,
+              "bottom": false
+            }
+          }
+        }
+      },
+      "type": "FIXED",
+      "label": "Segundo",
+      "order": [
+        "0"
+      ]
+    },
+    "layout_6": {
+      "type": "FIXED",
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_10",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "0.0%",
+            "width": "100.0%",
+            "height": "100.0%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": false,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH",
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "order": [
+        "0"
+      ]
+    },
+    "layout_7": {
+      "type": "FIXED",
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_11",
+          "bbox": {
+            "left": "0%",
+            "right": "0%",
+            "top": "0%",
+            "bottom": "0%",
+            "width": "100%",
+            "height": "100%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": false,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH",
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "order": [
+        "0"
+      ]
+    }
+  },
+  "exbVersion": "1.20.0",
+  "mainSizeMode": "LARGE",
+  "theme": "themes/master/",
+  "forBuilderAttributes": {
+    "lockLayout": false
+  },
+  "template": "blankfullscreen",
+  "widgets": {
+    "widget_1": {
+      "uri": "widgets/arcgis/arcgis-map/",
+      "version": "1.20.0",
+      "label": "Mapa",
+      "config": {
+        "toolConfig": {
+          "canZoom": true,
+          "canHome": true,
+          "canSearch": true,
+          "canNavigation": true
+        },
+        "isUseCustomMapState": false,
+        "initialMapDataSourceID": "dataSource_1",
+        "initialMapState": null,
+        "scaleRange": null,
+        "customLODs": null
+      },
+      "id": "widget_1",
+      "layouts": {
+        "MapFixedLayout": {
+          "LARGE": "layout_2"
+        }
+      },
+      "dataActions": {
+        "showOnMap": {
+          "config": {
+            "isUseCustomSymbol": true,
+            "isOperationalLayer": true,
+            "symbolOption": {
+              "pointSymbol": {
+                "type": "esriSMS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "angle": 0,
+                "xoffset": 0,
+                "yoffset": 0,
+                "size": 12,
+                "style": "esriSMSCircle",
+                "outline": {
+                  "type": "esriSLS",
+                  "color": [
+                    255,
+                    255,
+                    0,
+                    150
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid"
+                }
+              },
+              "polylineSymbol": {
+                "type": "esriSLS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "width": 0.75,
+                "style": "esriSLSSolid"
+              },
+              "polygonSymbol": {
+                "type": "esriSFS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "outline": {
+                  "type": "esriSLS",
+                  "color": [
+                    255,
+                    255,
+                    0,
+                    150
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid"
+                },
+                "style": "esriSFSSolid"
+              }
+            }
+          }
+        }
+      },
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_1",
+          "mainDataSourceId": "dataSource_1"
+        },
+        {
+          "dataSourceId": "dataSource_2",
+          "mainDataSourceId": "dataSource_2"
+        }
+      ]
+    },
+    "widget_2": {
+      "uri": "widgets/common/text/",
+      "version": "1.20.0",
+      "label": "Texto",
+      "config": {
+        "text": "<p><strong style=\"font-size: 25px; color: var(--sys-color-primary-text);\">﻿ACTIVIDADES EN MADRID </strong><em style=\"font-size: 15px; color: var(--sys-color-primary-text);\">(próximos 100 días)</em><strong style=\"font-size: 25px;\">﻿</strong></p>",
+        "style": {
+          "wrap": true
+        }
+      },
+      "id": "widget_2"
+    },
+    "widget_3": {
+      "uri": "widgets/common/date-filter/",
+      "version": "1.20.0",
+      "inControllerUx": "inPanel",
+      "icon": {
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 16 16\"><path fill=\"#000\" fill-rule=\"evenodd\" d=\"M5 0H4v1H0v15h16V1h-4V0h-1v1H5zm6 3v-.846H5V3H4v-.846H1.143V5h13.714V2.154H12V3zm3.857 3H1.143v8.846h13.714zM5 8.5v1H3v-1zm4 0H7v1h2zm4 0v1h-2v-1zm-8 4v-1H3v1zm2-1h2v1H7zm6 1v-1h-2v1z\" clip-rule=\"evenodd\"></path></svg>",
+        "properties": {
+          "filename": "EventOutlined",
+          "originalName": "outlined/data/event.svg",
+          "path": [
+            "data",
+            "EventOutlined"
+          ],
+          "inlineSvg": true,
+          "isUploaded": false,
+          "color": ""
+        }
+      },
+      "label": "Filtro de fecha",
+      "config": {
+        "addSourceByData": false,
+        "filterStyle": "INPUT",
+        "selectionMode": "SINGLE",
+        "autoApply": true,
+        "defaultDay": null
+      },
+      "id": "widget_3",
+      "useMapWidgetIds": [
+        "widget_1"
+      ]
+    },
+    "widget_4": {
+      "uri": "widgets/common/controller/",
+      "version": "1.20.0",
+      "inControllerUx": "offPanel",
+      "label": "Controlador de widget",
+      "config": {
+        "behavior": {
+          "onlyOpenOne": true,
+          "openStarts": [],
+          "displayType": "STACK",
+          "vertical": false,
+          "size": {},
+          "arrangement": "fixed"
+        },
+        "appearance": {
+          "space": 0,
+          "advanced": false,
+          "card": {
+            "showLabel": false,
+            "labelGrowth": 10,
+            "avatar": {
+              "type": "primary",
+              "size": "lg",
+              "shape": "circle",
+              "buttonSize": null,
+              "iconSize": null
+            }
+          }
+        }
+      },
+      "id": "widget_4",
+      "layouts": {
+        "controller": {
+          "LARGE": "layout_3"
+        }
+      }
+    },
+    "widget_6": {
+      "uri": "widgets/common/filter/",
+      "version": "1.20.0",
+      "label": "Filtrar",
+      "config": {
+        "logicalOperator": "OR",
+        "filterItems": [
+          {
+            "type": "SINGLE",
+            "name": "Selección de  distrito de la actividad",
+            "useDataSources": [
+              {
+                "dataSourceId": "dataSource_1-19d782b5f77-layer-2",
+                "mainDataSourceId": "dataSource_1-19d782b5f77-layer-2",
+                "rootDataSourceId": "dataSource_1",
+                "fields": [
+                  "district"
+                ]
+              }
+            ],
+            "icon": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 16 16\"><path fill=\"#000\" fill-rule=\"evenodd\" d=\"M13 6.133c0 .598-.28 1.46-.825 2.51-.53 1.02-1.247 2.102-1.981 3.102A46 46 0 0 1 8 14.492a48 48 0 0 1-2.194-2.747c-.734-1-1.451-2.081-1.98-3.102C3.28 7.593 3 6.731 3 6.133 3 3.277 5.26 1 8 1s5 2.277 5 5.133m1 0c0 2.685-3.768 7.311-5.332 9.115C8.258 15.722 8 16 8 16s-.258-.279-.668-.751C5.768 13.444 2 8.817 2 6.133 2 2.746 4.686 0 8 0s6 2.746 6 6.133M10 5.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0m1 0a3 3 0 1 1-6 0 3 3 0 0 1 6 0\" clip-rule=\"evenodd\"></path></svg>",
+              "properties": {
+                "filename": "Anclar",
+                "originalName": "outlined/application/pin.svg",
+                "path": [
+                  "generalAndArrows",
+                  "mapPin"
+                ],
+                "inlineSvg": true,
+                "isUploaded": false,
+                "color": "var(--ref-palette-neutral-1100)",
+                "size": 14
+              }
+            },
+            "sqlExprObj": {
+              "logicalOperator": "AND",
+              "parts": [
+                {
+                  "type": "SINGLE",
+                  "jimuFieldName": "district",
+                  "operator": "STRING_OPERATOR_IS",
+                  "valueOptions": {
+                    "isValid": true,
+                    "sourceType": "UNIQUE",
+                    "inputEditor": "SIMPLE_SELECT",
+                    "value": null
+                  },
+                  "displayType": "USE_ASK_FOR_VALUE",
+                  "askForValueOptions": {
+                    "label": "Distrito",
+                    "display": "BLOCK",
+                    "hint": "",
+                    "cascade": "NONE",
+                    "isEmptyOptionHidden": false
+                  },
+                  "displayLabel": null,
+                  "caseSensitive": false
+                }
+              ],
+              "sql": "",
+              "displaySQL": "(Distrito = ?)"
+            },
+            "autoApplyWhenWidgetOpen": false,
+            "collapseFilterExprs": false
+          },
+          {
+            "type": "SINGLE",
+            "name": "Precio de la actividad",
+            "useDataSources": [
+              {
+                "dataSourceId": "dataSource_1-19d782b5f77-layer-2",
+                "mainDataSourceId": "dataSource_1-19d782b5f77-layer-2",
+                "rootDataSourceId": "dataSource_1",
+                "fields": [
+                  "free"
+                ]
+              }
+            ],
+            "icon": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 16 16\"><path fill=\"#000\" fill-rule=\"evenodd\" d=\"M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6m4-3a4 4 0 0 1-4 4 6.5 6.5 0 0 0-6.5 6.5h-1a7.5 7.5 0 0 1 5.286-7.168A4 4 0 1 1 12 5m-1.04 10.395 4.382-4.702L14.62 10l-3.696 3.99-2.24-2.162-.684.73z\" clip-rule=\"evenodd\"></path></svg>",
+              "properties": {
+                "filename": "PersonCheckOutlined",
+                "originalName": "outlined/application/person-check.svg",
+                "path": [
+                  "application",
+                  "PersonCheckOutlined"
+                ],
+                "inlineSvg": true,
+                "isUploaded": false,
+                "color": "var(--ref-palette-neutral-1100)",
+                "size": 14
+              }
+            },
+            "sqlExprObj": {
+              "logicalOperator": "AND",
+              "parts": [
+                {
+                  "type": "SINGLE",
+                  "jimuFieldName": "free",
+                  "operator": "NUMBER_OPERATOR_IS",
+                  "valueOptions": {
+                    "isValid": true,
+                    "sourceType": "USER_INPUT",
+                    "inputEditor": "SIMPLE_SELECT",
+                    "value": null
+                  },
+                  "displayType": "USE_ASK_FOR_VALUE",
+                  "askForValueOptions": {
+                    "label": "Precio",
+                    "display": "BLOCK",
+                    "hint": "",
+                    "cascade": null
+                  },
+                  "displayLabel": null,
+                  "caseSensitive": false
+                }
+              ],
+              "sql": "",
+              "displaySQL": "(free = ?)"
+            },
+            "autoApplyWhenWidgetOpen": false,
+            "collapseFilterExprs": false
+          }
+        ],
+        "arrangeType": "BLOCK",
+        "triggerType": "TOGGLE",
+        "omitInternalStyle": false,
+        "resetAll": false,
+        "turnOffAll": false
+      },
+      "id": "widget_6",
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_1-19d782b5f77-layer-2",
+          "mainDataSourceId": "dataSource_1-19d782b5f77-layer-2",
+          "rootDataSourceId": "dataSource_1",
+          "fields": [
+            "district",
+            "free"
+          ]
+        }
+      ]
+    },
+    "widget_7": {
+      "uri": "widgets/layout/sidebar/",
+      "version": "1.20.0",
+      "label": "Barra lateral",
+      "config": {
+        "direction": "HORIZONTAL",
+        "collapseSide": "FIRST",
+        "overlay": true,
+        "size": "418px",
+        "divider": {
+          "visible": true,
+          "lineStyle": {
+            "type": "solid",
+            "color": "var(--sys-color-divider-primary)",
+            "width": "1px"
+          }
+        },
+        "resizable": true,
+        "toggleBtn": {
+          "visible": true,
+          "iconSource": 2,
+          "icon": "LEFT",
+          "offsetX": 15,
+          "offsetY": 0,
+          "position": "CENTER",
+          "iconSize": 17,
+          "width": 16,
+          "height": 80,
+          "border": {
+            "type": "solid",
+            "color": "var(--sys-color-primary-dark)",
+            "width": "3px"
+          },
+          "color": {
+            "normal": {
+              "icon": {
+                "useTheme": false,
+                "color": "var(--sys-color-primary-text)"
+              },
+              "bg": {
+                "useTheme": false,
+                "color": "var(--sys-color-primary-light)"
+              }
+            },
+            "hover": {
+              "bg": {
+                "useTheme": true,
+                "color": "var(--sys-color-action-pressed)"
+              }
+            }
+          },
+          "expandStyle": {
+            "style": {
+              "borderRadius": "0 4px 4px 0"
+            }
+          },
+          "collapseStyle": {
+            "style": {
+              "borderRadius": "0 4px 4px 0"
+            }
+          },
+          "template": "rect"
+        },
+        "defaultState": 0,
+        "firstPanelStyle": {
+          "textColor": "var(--ref-palette-neutral-1200)",
+          "background": {
+            "color": "var(--ref-palette-neutral-300)",
+            "fillType": "fill",
+            "image": {
+              "url": ""
+            }
+          }
+        }
+      },
+      "id": "widget_7",
+      "layouts": {
+        "FIRST": {
+          "LARGE": "layout_4"
+        },
+        "SECOND": {
+          "LARGE": "layout_5"
+        }
+      }
+    },
+    "widget_8": {
+      "uri": "widgets/common/navigator/",
+      "version": "1.20.0",
+      "label": "Navegación por vistas",
+      "config": {
+        "data": {
+          "type": "AUTO",
+          "section": "section_1",
+          "views": []
+        },
+        "display": {
+          "type": "nav",
+          "navStyle": "pills",
+          "standard": {
+            "gap": "0px",
+            "scrollable": true,
+            "showIcon": false,
+            "showText": true,
+            "iconPosition": "start",
+            "textAlign": "center"
+          },
+          "vertical": false,
+          "advanced": true
+        }
+      },
+      "id": "widget_8"
+    },
+    "widget_10": {
+      "uri": "widgets/arcgis/near-me/",
+      "version": "1.20.0",
+      "label": "Cerca de mí",
+      "config": {
+        "useMapWidget": false,
+        "generalSettings": {
+          "highlightColor": "#771ca2",
+          "searchAreaSymbol": {
+            "type": "esriSFS",
+            "color": {
+              "r": 119,
+              "g": 28,
+              "b": 162,
+              "a": 0.3
+            },
+            "outline": {
+              "type": "esriSLS",
+              "color": {
+                "r": 119,
+                "g": 28,
+                "b": 162,
+                "a": 1
+              },
+              "width": 1.5,
+              "style": "esriSLSSolid"
+            },
+            "style": "esriSFSSolid"
+          },
+          "keepResultsWhenClosed": true,
+          "urlParametersEnabled": true,
+          "noResultsFoundText": "No se encontraron resultados.",
+          "noResultMsgStyleSettings": {
+            "fontFamily": "Avenir Next",
+            "fontBold": false,
+            "fontItalic": false,
+            "fontUnderline": false,
+            "fontStrike": false,
+            "fontColor": "var(--sys-color-surface-paper-text)",
+            "fontSize": "12px"
+          },
+          "promptTextMessage": "",
+          "promptTextMsgStyleSettings": {
+            "fontFamily": "Avenir Next",
+            "fontBold": false,
+            "fontItalic": false,
+            "fontUnderline": false,
+            "fontStrike": false,
+            "fontColor": "var(--sys-color-surface-paper-text)",
+            "fontSize": "12px"
+          }
+        },
+        "configInfo": {
+          "dataSource_1": {
+            "analysisSettings": {
+              "layersInfo": [
+                {
+                  "useDataSource": {
+                    "dataSourceId": "dataSource_1-19d782b5f77-layer-2",
+                    "mainDataSourceId": "dataSource_1-19d782b5f77-layer-2",
+                    "rootDataSourceId": "dataSource_1"
+                  },
+                  "label": "Actividades Madrid",
+                  "analysisInfo": {
+                    "analysisId": "08130946959891616",
+                    "analysisType": "closest",
+                    "expandOnOpen": true,
+                    "returnIntersectedPolygons": false,
+                    "clipFeatures": false,
+                    "highlightResultsOnMap": true,
+                    "highlightColorOnMap": "#f507f5",
+                    "fieldsToExport": [
+                      "title",
+                      "free",
+                      "price",
+                      "dtstart",
+                      "dtend",
+                      "time_",
+                      "excluded_days",
+                      "days",
+                      "frequency",
+                      "interval_",
+                      "link",
+                      "event_location",
+                      "area",
+                      "locality",
+                      "postal_code",
+                      "organization_name",
+                      "audience",
+                      "description",
+                      "street_address",
+                      "district"
+                    ],
+                    "includeApproxDistance": false,
+                    "displayFeatureCount": true
+                  }
+                }
+              ],
+              "displayAnalysisIcon": true,
+              "displayMapSymbols": false,
+              "showDistFromInputLocation": true,
+              "onlyShowLayersResult": false,
+              "displayAllLayersResult": true,
+              "displayAllLayersResultOnMap": false,
+              "enableProximitySearch": false,
+              "saveFeatures": {
+                "saveInputLocation": false,
+                "pointFeature": {
+                  "enabled": false,
+                  "useDataSource": null
+                },
+                "polylineFeature": {
+                  "enabled": false,
+                  "useDataSource": null
+                },
+                "polygonFeature": {
+                  "enabled": false,
+                  "useDataSource": null
+                },
+                "searchAreaFeature": {
+                  "enabled": false,
+                  "useDataSource": null
+                }
+              }
+            },
+            "searchSettings": {
+              "headingLabel": "Localización",
+              "bufferDistance": 1,
+              "distanceUnits": "",
+              "showDistanceSettings": true,
+              "sketchTools": {
+                "showPoint": true,
+                "showPolyline": true,
+                "showPolygon": true
+              },
+              "activeToolWhenWidgetOpens": "none",
+              "searchByActiveMapArea": false,
+              "includeFeaturesOutsideMapArea": false,
+              "headingLabelStyle": {
+                "fontFamily": "Avenir Next",
+                "fontBold": false,
+                "fontItalic": false,
+                "fontUnderline": false,
+                "fontStrike": false,
+                "fontColor": "var(--sys-color-surface-paper-text)",
+                "fontSize": "13px"
+              },
+              "showInputAddress": true
+            }
+          },
+          "dataSource_2": {
+            "analysisSettings": {
+              "layersInfo": [],
+              "displayAnalysisIcon": false,
+              "displayMapSymbols": false,
+              "showDistFromInputLocation": true,
+              "onlyShowLayersResult": false,
+              "displayAllLayersResult": true,
+              "displayAllLayersResultOnMap": false,
+              "enableProximitySearch": false,
+              "saveFeatures": {
+                "saveInputLocation": false,
+                "pointFeature": {
+                  "enabled": false,
+                  "useDataSource": null
+                },
+                "polylineFeature": {
+                  "enabled": false,
+                  "useDataSource": null
+                },
+                "polygonFeature": {
+                  "enabled": false,
+                  "useDataSource": null
+                },
+                "searchAreaFeature": {
+                  "enabled": false,
+                  "useDataSource": null
+                }
+              }
+            },
+            "searchSettings": {
+              "headingLabel": "Localización",
+              "bufferDistance": 1,
+              "distanceUnits": "",
+              "showDistanceSettings": true,
+              "sketchTools": {
+                "showPoint": true,
+                "showPolyline": true,
+                "showPolygon": true
+              },
+              "activeToolWhenWidgetOpens": "none",
+              "searchByActiveMapArea": false,
+              "includeFeaturesOutsideMapArea": false,
+              "headingLabelStyle": {
+                "fontFamily": "Avenir Next",
+                "fontBold": false,
+                "fontItalic": false,
+                "fontUnderline": false,
+                "fontStrike": false,
+                "fontColor": "var(--sys-color-surface-paper-text)",
+                "fontSize": "13px"
+              },
+              "showInputAddress": true
+            }
+          }
+        }
+      },
+      "id": "widget_10",
+      "outputDataSources": [
+        "widget_10_output_closest_08130946959891616"
+      ],
+      "useMapWidgetIds": [
+        "widget_1"
+      ],
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_1-19d782b5f77-layer-2",
+          "mainDataSourceId": "dataSource_1-19d782b5f77-layer-2",
+          "rootDataSourceId": "dataSource_1",
+          "fields": [
+            "title",
+            "free",
+            "price",
+            "dtstart",
+            "dtend",
+            "time_",
+            "excluded_days",
+            "days",
+            "frequency",
+            "interval_",
+            "link",
+            "event_location",
+            "area",
+            "locality",
+            "postal_code",
+            "organization_name",
+            "audience",
+            "description",
+            "street_address",
+            "district"
+          ]
+        }
+      ],
+      "dataActions": {
+        "showOnMap": {
+          "config": {
+            "isUseCustomSymbol": true,
+            "isOperationalLayer": true,
+            "symbolOption": {
+              "pointSymbol": {
+                "type": "esriSMS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "angle": 0,
+                "xoffset": 0,
+                "yoffset": 0,
+                "size": 12,
+                "style": "esriSMSCircle",
+                "outline": {
+                  "type": "esriSLS",
+                  "color": [
+                    255,
+                    255,
+                    0,
+                    150
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid"
+                }
+              },
+              "polylineSymbol": {
+                "type": "esriSLS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "width": 0.75,
+                "style": "esriSLSSolid"
+              },
+              "polygonSymbol": {
+                "type": "esriSFS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "outline": {
+                  "type": "esriSLS",
+                  "color": [
+                    255,
+                    255,
+                    0,
+                    150
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid"
+                },
+                "style": "esriSFSSolid"
+              }
+            }
+          }
+        }
+      }
+    },
+    "widget_11": {
+      "uri": "widgets/arcgis/elevation-profile/",
+      "version": "1.20.0",
+      "label": "Perfil de elevación",
+      "config": {
+        "useMapWidget": false,
+        "activeDataSource": "dataSource_1",
+        "generalSettings": {
+          "allowExport": true,
+          "keepResultsWhenClosed": true,
+          "isSelectToolActive": false,
+          "isDrawToolActive": false,
+          "showGridAxis": true,
+          "showAxisTitles": false,
+          "showLegend": true,
+          "buttonStyle": "ICONTEXT"
+        },
+        "configInfo": {
+          "dataSource_1": {
+            "elevationLayersSettings": {
+              "addedElevationLayers": [
+                {
+                  "id": "57737136043384381776352583846",
+                  "useDataSource": null,
+                  "label": "Terrain3D",
+                  "elevationLayerUrl": "https://elevation3d.arcgis.com/arcgis/rest/services/WorldElevation3D/Terrain3D/ImageServer",
+                  "style": {
+                    "lineType": "solid-line",
+                    "lineColor": "#b54900",
+                    "lineThickness": 2
+                  },
+                  "displayStatistics": true,
+                  "selectedStatistics": [
+                    {
+                      "name": "maxDistance",
+                      "label": "Distancia MÁX.",
+                      "enabled": true
+                    },
+                    {
+                      "name": "maxElevation",
+                      "label": "Elevación MÁX.",
+                      "enabled": true
+                    },
+                    {
+                      "name": "avgElevation",
+                      "label": "Elevación MEDIA",
+                      "enabled": true
+                    },
+                    {
+                      "name": "minElevation",
+                      "label": "Elevación MÍN.",
+                      "enabled": true
+                    },
+                    {
+                      "name": "elevationGain",
+                      "label": "Ganancia de elevación",
+                      "enabled": true
+                    },
+                    {
+                      "name": "maxNegativeSlope",
+                      "label": "Pendiente negativa MÁX.",
+                      "enabled": true
+                    },
+                    {
+                      "name": "avgNegativeSlope",
+                      "label": "Pendiente negativa MEDIA",
+                      "enabled": true
+                    },
+                    {
+                      "name": "maxPositiveSlope",
+                      "label": "Pendiente positiva MÁX.",
+                      "enabled": true
+                    },
+                    {
+                      "name": "avgPositiveSlope",
+                      "label": "Pendiente positiva MEDIA",
+                      "enabled": true
+                    },
+                    {
+                      "name": "elevationLoss",
+                      "label": "Pérdida de elevación",
+                      "enabled": true
+                    }
+                  ]
+                }
+              ],
+              "groundLayerId": "57737136043384381776352583846",
+              "linearUnit": "",
+              "elevationUnit": "",
+              "showVolumetricObjLineInGraph": true,
+              "volumetricObjSettingsOptions": {
+                "id": "178001554000536971776352583591",
+                "style": {
+                  "lineType": "solid-line",
+                  "lineColor": "#cf4ccf",
+                  "lineThickness": 2
+                },
+                "volumetricObjLabel": "Objetos volumétricos",
+                "displayStatistics": true,
+                "selectedStatistics": [
+                  {
+                    "name": "maxDistance",
+                    "label": "Distancia MÁX.",
+                    "enabled": true
+                  },
+                  {
+                    "name": "maxElevation",
+                    "label": "Elevación MÁX.",
+                    "enabled": true
+                  },
+                  {
+                    "name": "avgElevation",
+                    "label": "Elevación MEDIA",
+                    "enabled": true
+                  },
+                  {
+                    "name": "minElevation",
+                    "label": "Elevación MÍN.",
+                    "enabled": true
+                  },
+                  {
+                    "name": "elevationGain",
+                    "label": "Ganancia de elevación",
+                    "enabled": true
+                  },
+                  {
+                    "name": "maxNegativeSlope",
+                    "label": "Pendiente negativa MÁX.",
+                    "enabled": true
+                  },
+                  {
+                    "name": "avgNegativeSlope",
+                    "label": "Pendiente negativa MEDIA",
+                    "enabled": true
+                  },
+                  {
+                    "name": "maxPositiveSlope",
+                    "label": "Pendiente positiva MÁX.",
+                    "enabled": true
+                  },
+                  {
+                    "name": "avgPositiveSlope",
+                    "label": "Pendiente positiva MEDIA",
+                    "enabled": true
+                  },
+                  {
+                    "name": "elevationLoss",
+                    "label": "Pérdida de elevación",
+                    "enabled": true
+                  }
+                ]
+              }
+            },
+            "profileSettings": {
+              "isProfileSettingsEnabled": false,
+              "isCustomizeOptionEnabled": false,
+              "layers": [],
+              "selectionModeOptions": {
+                "selectionMode": "multiple",
+                "style": {
+                  "lineType": "dotted-line",
+                  "lineColor": "#fcfc03",
+                  "lineThickness": 3
+                }
+              },
+              "supportAddedLayers": false
+            },
+            "assetSettings": {
+              "isAssetSettingsEnabled": false,
+              "layers": [],
+              "assetIntersectingBuffer": {
+                "enabled": false,
+                "bufferDistance": 10,
+                "bufferUnits": "",
+                "bufferSymbol": {
+                  "type": "esriSFS",
+                  "color": [
+                    239,
+                    132,
+                    38,
+                    128
+                  ],
+                  "outline": {
+                    "type": "esriSLS",
+                    "color": [
+                      184,
+                      115,
+                      59,
+                      255
+                    ],
+                    "width": 1.5,
+                    "style": "esriSLSSolid"
+                  },
+                  "style": "esriSFSSolid"
+                }
+              }
+            }
+          },
+          "dataSource_2": {
+            "elevationLayersSettings": {
+              "addedElevationLayers": [
+                {
+                  "id": "29192443414281591776352583848",
+                  "useDataSource": {
+                    "dataSourceId": "dataSource_2-globalElevation",
+                    "mainDataSourceId": "dataSource_2-globalElevation",
+                    "rootDataSourceId": "dataSource_2"
+                  },
+                  "label": "Terrain3D",
+                  "elevationLayerUrl": "https://elevation3d.arcgis.com/arcgis/rest/services/WorldElevation3D/Terrain3D/ImageServer",
+                  "style": {
+                    "lineType": "solid-line",
+                    "lineColor": "#b54900",
+                    "lineThickness": 2
+                  },
+                  "displayStatistics": true,
+                  "selectedStatistics": [
+                    {
+                      "name": "maxDistance",
+                      "label": "Distancia MÁX.",
+                      "enabled": true
+                    },
+                    {
+                      "name": "maxElevation",
+                      "label": "Elevación MÁX.",
+                      "enabled": true
+                    },
+                    {
+                      "name": "avgElevation",
+                      "label": "Elevación MEDIA",
+                      "enabled": true
+                    },
+                    {
+                      "name": "minElevation",
+                      "label": "Elevación MÍN.",
+                      "enabled": true
+                    },
+                    {
+                      "name": "elevationGain",
+                      "label": "Ganancia de elevación",
+                      "enabled": true
+                    },
+                    {
+                      "name": "maxNegativeSlope",
+                      "label": "Pendiente negativa MÁX.",
+                      "enabled": true
+                    },
+                    {
+                      "name": "avgNegativeSlope",
+                      "label": "Pendiente negativa MEDIA",
+                      "enabled": true
+                    },
+                    {
+                      "name": "maxPositiveSlope",
+                      "label": "Pendiente positiva MÁX.",
+                      "enabled": true
+                    },
+                    {
+                      "name": "avgPositiveSlope",
+                      "label": "Pendiente positiva MEDIA",
+                      "enabled": true
+                    },
+                    {
+                      "name": "elevationLoss",
+                      "label": "Pérdida de elevación",
+                      "enabled": true
+                    }
+                  ]
+                }
+              ],
+              "groundLayerId": "29192443414281591776352583848",
+              "linearUnit": "",
+              "elevationUnit": "",
+              "showVolumetricObjLineInGraph": true,
+              "volumetricObjSettingsOptions": {
+                "id": "178001554000536971776352583591",
+                "style": {
+                  "lineType": "solid-line",
+                  "lineColor": "#cf4ccf",
+                  "lineThickness": 2
+                },
+                "volumetricObjLabel": "Objetos volumétricos",
+                "displayStatistics": true,
+                "selectedStatistics": [
+                  {
+                    "name": "maxDistance",
+                    "label": "Distancia MÁX.",
+                    "enabled": true
+                  },
+                  {
+                    "name": "maxElevation",
+                    "label": "Elevación MÁX.",
+                    "enabled": true
+                  },
+                  {
+                    "name": "avgElevation",
+                    "label": "Elevación MEDIA",
+                    "enabled": true
+                  },
+                  {
+                    "name": "minElevation",
+                    "label": "Elevación MÍN.",
+                    "enabled": true
+                  },
+                  {
+                    "name": "elevationGain",
+                    "label": "Ganancia de elevación",
+                    "enabled": true
+                  },
+                  {
+                    "name": "maxNegativeSlope",
+                    "label": "Pendiente negativa MÁX.",
+                    "enabled": true
+                  },
+                  {
+                    "name": "avgNegativeSlope",
+                    "label": "Pendiente negativa MEDIA",
+                    "enabled": true
+                  },
+                  {
+                    "name": "maxPositiveSlope",
+                    "label": "Pendiente positiva MÁX.",
+                    "enabled": true
+                  },
+                  {
+                    "name": "avgPositiveSlope",
+                    "label": "Pendiente positiva MEDIA",
+                    "enabled": true
+                  },
+                  {
+                    "name": "elevationLoss",
+                    "label": "Pérdida de elevación",
+                    "enabled": true
+                  }
+                ]
+              }
+            },
+            "profileSettings": {
+              "isProfileSettingsEnabled": false,
+              "isCustomizeOptionEnabled": false,
+              "layers": [],
+              "selectionModeOptions": {
+                "selectionMode": "multiple",
+                "style": {
+                  "lineType": "dotted-line",
+                  "lineColor": "#fcfc03",
+                  "lineThickness": 3
+                }
+              },
+              "supportAddedLayers": false
+            },
+            "assetSettings": {
+              "isAssetSettingsEnabled": false,
+              "layers": [],
+              "assetIntersectingBuffer": {
+                "enabled": false,
+                "bufferDistance": 10,
+                "bufferUnits": "",
+                "bufferSymbol": {
+                  "type": "esriSFS",
+                  "color": [
+                    239,
+                    132,
+                    38,
+                    128
+                  ],
+                  "outline": {
+                    "type": "esriSLS",
+                    "color": [
+                      184,
+                      115,
+                      59,
+                      255
+                    ],
+                    "width": 1.5,
+                    "style": "esriSLSSolid"
+                  },
+                  "style": "esriSFSSolid"
+                }
+              }
+            }
+          }
+        }
+      },
+      "id": "widget_11",
+      "outputDataSources": [
+        "widget_11-output"
+      ],
+      "useDataSources": [],
+      "useMapWidgetIds": [
+        "widget_1"
+      ]
+    },
+    "widget_12": {
+      "uri": "widgets/arcgis/legend/",
+      "version": "1.20.0",
+      "label": "Leyenda",
+      "config": {
+        "cardStyle": false,
+        "cardLayout": "auto",
+        "style": {
+          "useCustom": true,
+          "background": {
+            "color": "var(--sys-color-primary-text)",
+            "fillType": "fill"
+          }
+        }
+      },
+      "id": "widget_12",
+      "useMapWidgetIds": [
+        "widget_1"
+      ],
+      "style": {
+        "border": {
+          "type": "double",
+          "color": "var(--sys-color-primary-main)",
+          "width": "0px"
+        },
+        "boxShadow": {
+          "presetStyle": "shadow-3"
+        }
+      }
+    }
+  },
+  "widgetsManifest": {},
+  "views": {
+    "view_1": {
+      "id": "view_1",
+      "label": "Cerca de mí",
+      "layout": {
+        "LARGE": "layout_6"
+      }
+    },
+    "view_2": {
+      "id": "view_2",
+      "label": "Perfil de elevación",
+      "layout": {
+        "LARGE": "layout_7"
+      }
+    }
+  },
+  "sections": {
+    "section_1": {
+      "id": "section_1",
+      "label": "Sección",
+      "views": [
+        "view_1",
+        "view_2"
+      ]
+    }
+  },
+  "dialogs": {},
+  "messageConfigs": {},
+  "attributes": {
+    "portalUrl": "https://educacionEsri.maps.arcgis.com",
+    "favicon": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 16 16\"><path fill=\"#000\" fill-rule=\"evenodd\" d=\"M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0m3.83 3.162c.067.24.01.47-.273.47a.67.67 0 0 0 .16-.55l.012.009q.055.037.1.071zm-.371-.95zm0 0 .206.072a.8.8 0 0 0-.428.158.4.4 0 0 1 .222-.23M7.792 1.01q.319-.029.638.012l-.054.083-.1-.004c-.173-.007-.462-.02-.553-.006.04-.04.04-.043.042-.047.001-.004.003-.009.028-.038zM2.113 11.777q.192.3.414.58a1 1 0 0 1 .166-.175 7 7 0 0 0-.58-.405m8.02 2.89a6.99 6.99 0 0 1-7.058-1.695c-.003-.07 0-.08.059-.122 1-.692.512-1.033-1.055-2.047-.123-.084-.179-.132-.19-.165-.049-1.08-.069-1.115-.236-1.41-.09-.157-.223-.39-.426-.903a2 2 0 0 0-.222-.427 6.97 6.97 0 0 1 1.911-4.701q.15.003.276.01c.44.023.697.036.9-.483.015-.04.06-.16.073-.121.156.009.273.038.369.061.335.083.43.107 1.149-.961q.11-.167.157-.36.3-.097.613-.166c-.465.623-.137 1.095.319 1.095.064 0 .22-.067.402-.146.22-.096.482-.21.668-.241l.22.013c.454.03.678.046.981-.35q.125-.226.3-.416a7 7 0 0 1 1.548.498c-.294.224-.322.322-.359.45a1 1 0 0 1-.201.388c-.334.444-.017.803.425 1.138a2 2 0 0 0-.28.242.6.6 0 0 0-.223-.321.67.67 0 0 0-.735-.596.599.599 0 0 0-.147 1.122c.01.197.12.376.292.473-.145.214-.097.373-.035.58l.025.083c-.023 0-.082-.013-.148-.028a1.4 1.4 0 0 0-.226-.041c-.72 0-.785 1.215-.46 1.543-.734.632-.802.776-.895.971l-.022.046a1.92 1.92 0 0 0-1.248 1.686.5.5 0 0 1-.16.403.53.53 0 0 0-.157.279c-.102.485.146.728.435 1.006.14.137.187.267.235.403.062.172.127.354.393.57.518.432.805.388 1.404.298l.199-.03a2.34 2.34 0 0 1 1.257.134c.09.021.181.057.1.298a.596.596 0 0 0 .133.739.28.28 0 0 1 .11.19c.031.397-.053.484-.186.621-.081.084-.18.186-.284.389zm.583-8.812-.2-.098.113.209a.84.84 0 0 1-.315.284.7.7 0 0 1-.094.14c.019.025-.069.16-.089.185.682-.151 1.73-.077 1.63.616.186.205.43.35.698.416a.533.533 0 0 1 .656-.356c.072 0 .143.034.212.068.047.023.093.045.138.057q.272-.02.52-.136a1.3 1.3 0 0 0-.088-.284 1.6 1.6 0 0 0-.27-.038c-.184-.015-.34-.027-.487-.217a.593.593 0 0 1-.914-.493 2 2 0 0 0-.325-.339c-.326.324-.52.198-.83-.002l-.1-.064a.31.31 0 0 0-.255.052m-1.196.124L9.46 5.97a2 2 0 0 0-.005.147.7.7 0 0 1 .063-.137h.001zm1.844 8.159zm-.241-1.172c.275.324.366.766.241 1.172a6.994 6.994 0 0 0 .786-11.766l-.022.005q-.012.005-.024.006c1.222.672.219 2.643-.96 1.935a.87.87 0 0 1-.691.33.8.8 0 0 1-.065.216l.033.098a.8.8 0 0 1 .36.04.95.95 0 0 1 .705.183c.585-.355 1.233.179 1.488.733a.8.8 0 0 1 .72.205.945.945 0 0 1 .935.511 1.3 1.3 0 0 1 .112.342v-.001c.314.902-.943 1.41-1.646 1.118-.571.749-1.988.007-2.121-.763a3.4 3.4 0 0 0-.521.017c-.372.033-.68.06-.944-.26-.085.127-.362.382-.56.564a2 2 0 0 0-.208.201c-.18.476-.408.548-.63.618-.244.077-.482.153-.646.758a2 2 0 0 0-.043.332c-.014.223-.025.41-.29.703.24.224.435.492.573.79.172.585.576.531 1.1.462.347-.046.746-.098 1.165.022.075.026.332.082.432.104l.041.009a.954.954 0 0 1 .68 1.316\" clip-rule=\"evenodd\"></path></svg>",
+      "properties": {
+        "filename": "SharedPublicOutlined",
+        "originalName": "outlined/application/shared-public.svg",
+        "path": [
+          "application",
+          "SharedPublicOutlined"
+        ],
+        "inlineSvg": true,
+        "isUploaded": false,
+        "color": "var(--ref-palette-neutral-1100)"
+      }
+    },
+    "isWebTier": false,
+    "clientId": "CkZkxoDnC70iwtmy",
+    "express": false,
+    "title": "Actividades Madrid - LHC",
+    "description": "",
+    "type": "Web Experience",
+    "thumbnail": null
+  },
+  "timestamp": 1776353073720,
+  "sharedThemeVariables": {
+    "header": {},
+    "body": {},
+    "button": {}
+  },
+  "mainLocale": "es",
+  "dataSources": {
+    "dataSource_1": {
+      "id": "dataSource_1",
+      "type": "WEB_MAP",
+      "sourceLabel": "Actividades Madrid Exp2026 - LHC",
+      "itemId": "9911c807d30940f5b0b96810b3e17ef4",
+      "portalUrl": "https://educacionEsri.maps.arcgis.com"
+    },
+    "dataSource_2": {
+      "id": "dataSource_2",
+      "type": "WEB_SCENE",
+      "sourceLabel": "Actividades Madrid Exp2026 -LHC",
+      "itemId": "1125f4c7ec7b494986802503df7a23c9",
+      "portalUrl": "https://educacionEsri.maps.arcgis.com"
+    },
+    "widget_10_output_closest_08130946959891616": {
+      "id": "widget_10_output_closest_08130946959891616",
+      "type": "FEATURE_LAYER",
+      "label": "Actividades Madrid (Entidad más cercana)",
+      "isOutputFromWidget": true,
+      "schema": {
+        "idField": "OBJECTID",
+        "fields": {
+          "title": {
+            "jimuName": "title",
+            "name": "title",
+            "type": "STRING",
+            "esriType": "esriFieldTypeString",
+            "alias": "title"
+          },
+          "free": {
+            "jimuName": "free",
+            "name": "free",
+            "type": "NUMBER",
+            "esriType": "esriFieldTypeInteger",
+            "alias": "free",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 2,
+              "minimumFractionDigits": 0,
+              "style": "decimal",
+              "useGrouping": "always"
+            }
+          },
+          "price": {
+            "jimuName": "price",
+            "name": "price",
+            "type": "STRING",
+            "esriType": "esriFieldTypeString",
+            "alias": "Precio"
+          },
+          "dtstart": {
+            "jimuName": "dtstart",
+            "name": "dtstart",
+            "type": "DATE",
+            "esriType": "esriFieldTypeDate",
+            "alias": "Fecha de inicio",
+            "fieldFormat": {
+              "type": "date-time",
+              "dateStyle": "full",
+              "hour12": "auto"
+            }
+          },
+          "dtend": {
+            "jimuName": "dtend",
+            "name": "dtend",
+            "type": "DATE",
+            "esriType": "esriFieldTypeDate",
+            "alias": "Fecha finalización",
+            "fieldFormat": {
+              "type": "date-time",
+              "dateStyle": "full",
+              "hour12": "auto"
+            }
+          },
+          "time_": {
+            "jimuName": "time_",
+            "name": "time_",
+            "type": "STRING",
+            "esriType": "esriFieldTypeString",
+            "alias": "Hora"
+          },
+          "excluded_days": {
+            "jimuName": "excluded_days",
+            "name": "excluded_days",
+            "type": "STRING",
+            "esriType": "esriFieldTypeString",
+            "alias": "excluded_days"
+          },
+          "days": {
+            "jimuName": "days",
+            "name": "days",
+            "type": "STRING",
+            "esriType": "esriFieldTypeString",
+            "alias": "Días"
+          },
+          "frequency": {
+            "jimuName": "frequency",
+            "name": "frequency",
+            "type": "STRING",
+            "esriType": "esriFieldTypeString",
+            "alias": "Organizado por:"
+          },
+          "interval_": {
+            "jimuName": "interval_",
+            "name": "interval_",
+            "type": "NUMBER",
+            "esriType": "esriFieldTypeInteger",
+            "alias": "interval_",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 2,
+              "minimumFractionDigits": 0,
+              "style": "decimal",
+              "useGrouping": "always"
+            }
+          },
+          "link": {
+            "jimuName": "link",
+            "name": "link",
+            "type": "STRING",
+            "esriType": "esriFieldTypeString",
+            "alias": "link"
+          },
+          "event_location": {
+            "jimuName": "event_location",
+            "name": "event_location",
+            "type": "STRING",
+            "esriType": "esriFieldTypeString",
+            "alias": "Localización del evento"
+          },
+          "area": {
+            "jimuName": "area",
+            "name": "area",
+            "type": "STRING",
+            "esriType": "esriFieldTypeString",
+            "alias": "area"
+          },
+          "locality": {
+            "jimuName": "locality",
+            "name": "locality",
+            "type": "STRING",
+            "esriType": "esriFieldTypeString",
+            "alias": "locality"
+          },
+          "postal_code": {
+            "jimuName": "postal_code",
+            "name": "postal_code",
+            "type": "NUMBER",
+            "esriType": "esriFieldTypeInteger",
+            "alias": "postal_code",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 2,
+              "minimumFractionDigits": 0,
+              "style": "decimal",
+              "useGrouping": "always"
+            }
+          },
+          "organization_name": {
+            "jimuName": "organization_name",
+            "name": "organization_name",
+            "type": "STRING",
+            "esriType": "esriFieldTypeString",
+            "alias": "organization_name"
+          },
+          "audience": {
+            "jimuName": "audience",
+            "name": "audience",
+            "type": "STRING",
+            "esriType": "esriFieldTypeString",
+            "alias": "audience"
+          },
+          "description": {
+            "jimuName": "description",
+            "name": "description",
+            "type": "STRING",
+            "esriType": "esriFieldTypeString",
+            "alias": "Descripción"
+          },
+          "street_address": {
+            "jimuName": "street_address",
+            "name": "street_address",
+            "type": "STRING",
+            "esriType": "esriFieldTypeString",
+            "alias": "street_address"
+          },
+          "district": {
+            "jimuName": "district",
+            "name": "district",
+            "type": "STRING",
+            "esriType": "esriFieldTypeString",
+            "alias": "Distrito"
+          }
+        }
+      },
+      "geometryType": "esriGeometryPoint"
+    },
+    "widget_11-output": {
+      "id": "widget_11-output",
+      "type": "FEATURE_LAYER",
+      "label": "Estadísticas de Perfil de elevación",
+      "originDataSources": [],
+      "isOutputFromWidget": true,
+      "isDataInDataSourceInstance": false,
+      "schema": {
+        "label": "Estadísticas de Perfil de elevación",
+        "idField": "OBJECTID",
+        "fields": {
+          "name": {
+            "alias": "Nombre",
+            "type": "NUMBER",
+            "jimuName": "name",
+            "name": "name"
+          },
+          "OBJECTID": {
+            "alias": "OBJECTID",
+            "type": "NUMBER",
+            "jimuName": "OBJECTID",
+            "name": "OBJECTID"
+          },
+          "maxDistance": {
+            "alias": "DistanciaMÁX.",
+            "type": "STRING",
+            "jimuName": "maxDistance",
+            "name": "maxDistance"
+          },
+          "minElevation": {
+            "alias": "ElevaciónMÍN.",
+            "type": "STRING",
+            "jimuName": "minElevation",
+            "name": "minElevation"
+          },
+          "maxElevation": {
+            "alias": "ElevaciónMÁX.",
+            "type": "STRING",
+            "jimuName": "maxElevation",
+            "name": "maxElevation"
+          },
+          "avgElevation": {
+            "alias": "ElevaciónMEDIA",
+            "type": "STRING",
+            "jimuName": "avgElevation",
+            "name": "avgElevation"
+          },
+          "elevationGain": {
+            "alias": "Gananciadeelevación",
+            "type": "STRING",
+            "jimuName": "elevationGain",
+            "name": "elevationGain"
+          },
+          "elevationLoss": {
+            "alias": "Pérdidadeelevación",
+            "type": "STRING",
+            "jimuName": "elevationLoss",
+            "name": "elevationLoss"
+          },
+          "maxPositiveSlope": {
+            "alias": "PendientepositivaMÁX.",
+            "type": "STRING",
+            "jimuName": "maxPositiveSlope",
+            "name": "maxPositiveSlope"
+          },
+          "maxNegativeSlope": {
+            "alias": "PendientenegativaMÁX.",
+            "type": "STRING",
+            "jimuName": "maxNegativeSlope",
+            "name": "maxNegativeSlope"
+          },
+          "avgPositiveSlope": {
+            "alias": "PendientepositivaMEDIA",
+            "type": "STRING",
+            "jimuName": "avgPositiveSlope",
+            "name": "avgPositiveSlope"
+          },
+          "avgNegativeSlope": {
+            "alias": "PendientenegativaMEDIA",
+            "type": "STRING",
+            "jimuName": "avgNegativeSlope",
+            "name": "avgNegativeSlope"
+          }
+        }
+      },
+      "geometryType": "esriGeometryPolyline"
+    }
+  },
+  "pageStructure": [
+    {
+      "page_0": []
+    }
+  ],
+  "header": {
+    "layout": {
+      "LARGE": "layout_1"
+    },
+    "height": {
+      "LARGE": 60
+    },
+    "backgroundColor": "var(--sys-color-primary-light)",
+    "textColor": "#000"
+  },
+  "customThemeOptions": {
+    "src": {
+      "primary": {
+        "color": "#923bbc",
+        "harmonize": true
+      },
+      "secondary": {
+        "color": "#2c90ca",
+        "harmonize": true
+      }
+    },
+    "sys": {
+      "color": {
+        "mode": "light",
+        "light": {
+          "secondary": {
+            "main": "#2c90ca"
+          },
+          "primary": {
+            "main": "#923bbc"
+          }
+        }
+      }
+    }
+  },
+  "controllerPanels": {
+    "widget_4": {
+      "position": "TOP_RIGHT",
+      "width": "360px",
+      "height": "307px",
+      "offsetX": 0,
+      "offsetY": 60,
+      "widthMode": "CUSTOM",
+      "heightMode": "CUSTOM"
+    }
+  },
+  "historyLabels": {
+    "pages": {
+      "page_0": [
+        "Página"
+      ]
+    },
+    "views": {
+      "view_1": [
+        "Vista"
+      ],
+      "view_2": [
+        "Vista 2"
+      ]
+    }
+  },
+  "publishTimestamp": 1776353075257
+}
